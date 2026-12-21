@@ -1,121 +1,360 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Omkar Korde | Personal Portfolio</title>
-    <!-- Google Font: Poppins -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omkar Korde | AWS DevOps Engineer</title>
 
-        body {
-            font-family: 'Poppins', sans-serif;
-            background-color: #f0f2f5;
-            color: #1f2937;
-            line-height: 1.6;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        /* Modern Gradient Header */
-        header {
-            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
-            color: white;
-            padding: 60px 20px;
-            text-align: center;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #263244;
+    line-height: 1.7;
+}
 
-        header h1 {
-            font-size: 2.8rem;
-            font-weight: 700;
-            margin-bottom: 10px;
-            letter-spacing: 0.5px;
-        }
+/* Header */
+header {
+    background: #111827;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
 
-        header p {
-            font-size: 1.2rem;
-            color: #cbd5e1;
-            font-weight: 300;
-        }
+header h2 {
+    color: #38bdf8;
+}
 
-        /* Sticky Navigation Bar */
-        nav {
-            background-color: #0f172a;
-            padding: 15px 0;
-            text-align: center;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
 
-        nav a {
-            color: #e2e8f0;
-            text-decoration: none;
-            margin: 0 20px;
-            font-weight: 600;
-            font-size: 1rem;
-            transition: color 0.3s ease;
-        }
+nav a:hover {
+    color: #38bdf8;
+}
 
-        nav a:hover {
-            color: #38bdf8;
-        }
+/* Hero */
+.hero {
+    padding: 90px 10%;
+    background: #172554;
+    color: white;
+    text-align: center;
+}
 
-        /* Main Container */
-        main {
-            max-width: 900px;
-            width: 92%;
-            margin: 40px auto;
-            flex: 1;
-        }
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
 
-        /* Card Style for Sections */
-        section {
-            background-color: #ffffff;
-            padding: 40px;
-            margin-bottom: 30px;
-            border-radius: 16px;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
-            transition: transform 0.3s ease;
-        }
+.hero h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
 
-        section:hover {
-            transform: translateY(-4px);
-        }
+.hero p {
+    max-width: 650px;
+    margin: auto;
+}
 
-        h2 {
-            font-size: 1.8rem;
-            color: #0f172a;
-            margin-bottom: 20px;
-            border-bottom: 3px solid #38bdf8;
-            display: inline-block;
-            padding-bottom: 5px;
-        }
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #38bdf8;
+    color: #102033;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
 
-        /* About Section Layout */
-        .about-container {
-            display: flex;
-            align-items: center;
-            gap: 35px;
-            flex-wrap: wrap;
-        }
+/* Main sections */
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+}
 
-        .profile-img {
-            width: 180px;
-            height: 180px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 4px solid #38bdf8;
-            box-shadow: 0 8px 16px rgba(56, 189, 248, 0.25);
-        }
+section {
+    padding: 55px 0;
+}
 
-        .about-text {
-            flex:
+.section-title {
+    font-size: 28px;
+    color: #172554;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #38bdf8;
+    display: inline-block;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.card h3 {
+    color: #1d4ed8;
+    margin-bottom: 8px;
+}
+
+.card ul {
+    padding-left: 22px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill {
+    background: #e0f2fe;
+    color: #075985;
+    padding: 9px 16px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Contact */
+.contact a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Responsive */
+@media(max-width: 650px) {
+    header {
+        justify-content: center;
+        text-align: center;
+        gap: 12px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero {
+        padding: 65px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .container {
+        width: 90%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h2>Omkar Korde</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<div class="hero" id="home">
+    <h1>Hi, I'm Omkar Korde</h1>
+    <h3>AWS Cloud & DevOps Engineer</h3>
+
+    <p>
+        Cloud and DevOps enthusiast with 6 months of practical
+        internship experience in AWS cloud infrastructure,
+        automation and deployment.
+    </p>
+
+    <a href="#contact" class="btn">Contact Me</a>
+</div>
+
+<main class="container">
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="card">
+        <p>
+            I am a Computer Science graduate currently pursuing
+            Master of Computer Science (MCS).
+
+            I have 6 months of internship experience as an
+            AWS DevOps Engineer at Greatway Software Private Limited,
+            Pune.
+
+            I am interested in cloud infrastructure, CI/CD pipelines,
+            automation and learning new technologies.
+        </p>
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+    <h2 class="section-title">Internship Experience</h2>
+
+    <div class="card">
+        <h3>AWS DevOps Engineer Intern</h3>
+        <strong>Greatway Software Private Limited | Pune</strong>
+        <p><small>March 03, 2025 – September 03, 2025</small></p>
+
+        <ul>
+            <li>Managed and optimized AWS infrastructure across EC2 and S3.</li>
+            <li>Configured IAM policies, VPC configurations and SNS notifications.</li>
+            <li>Deployed and managed containerized applications using Docker.</li>
+            <li>Designed and maintained CI/CD pipelines using Jenkins and GitHub.</li>
+            <li>Monitored cloud resources using CloudWatch.</li>
+            <li>Configured Linux servers and performed system troubleshooting.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <h2 class="section-title">Education</h2>
+
+    <div class="card">
+        <h3>Master of Computer Science (MCS)</h3>
+        <p>SPPU – Pune</p>
+        <p>Expected Graduation: May 2027</p>
+    </div>
+
+    <div class="card">
+        <h3>Bachelor of Science</h3>
+        <p>SPPU – Pune</p>
+        <p>Graduated: May 2025</p>
+    </div>
+</section>
+
+<!-- CERTIFICATION -->
+<section id="certifications">
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="card">
+        <h3>AWS DevOps: Basics of EC2, S3, IAM and CI/CD</h3>
+        <p>Fusion Software Institute</p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills">
+        <span class="skill">Python</span>
+        <span class="skill">Linux</span>
+        <span class="skill">AWS EC2</span>
+        <span class="skill">AWS S3</span>
+        <span class="skill">AWS EBS</span>
+        <span class="skill">AWS RDS</span>
+        <span class="skill">AWS VPC</span>
+        <span class="skill">AWS IAM</span>
+        <span class="skill">AWS Lambda</span>
+        <span class="skill">AWS SNS</span>
+        <span class="skill">AWS ELB</span>
+        <span class="skill">AWS EFS</span>
+        <span class="skill">CloudFront</span>
+        <span class="skill">Amazon Polly</span>
+        <span class="skill">Amazon Lex</span>
+        <span class="skill">GitHub</span>
+        <span class="skill">Docker</span>
+        <span class="skill">Jenkins</span>
+        <span class="skill">Ansible</span>
+        <span class="skill">Kubernetes</span>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="card">
+        <h3>Auto-Scale Guard – High Availability AWS Infrastructure</h3>
+        <ul>
+            <li>Designed 2-tier auto-scaling infrastructure with load balancing.</li>
+            <li>Implemented CloudWatch alerts and SNS notifications.</li>
+            <li>Validated auto-scaling under stress conditions.</li>
+            <li>Created architecture diagrams and technical documentation.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Maven Application CI/CD Deployment using AWS & Jenkins</h3>
+        <ul>
+            <li>Built and deployed a Java Maven application using Jenkins CI/CD.</li>
+            <li>Integrated GitHub with Jenkins for automated builds.</li>
+            <li>Configured Jenkins to perform code checkout, Maven build and deployment.</li>
+            <li>Hosted the application on AWS EC2 instances.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="card contact">
+        <p>Email: <a href="mailto:okorde28@gmail.com">
+            okorde28@gmail.com</a></p>
+
+        <p>Phone: <a href="tel:+917507631621">
+            +91 7507631621</a></p>
+
+        <p>Location: Pune, Maharashtra</p>
+
+        <p>
+            LinkedIn:
+            <a href="#" target="_blank">My LinkedIn Profile</a>
+        </p>
+
+        <p>
+            GitHub:
+            <a href="#" target="_blank">My GitHub Profile</a>
+        </p>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Omkar Korde | AWS Cloud & DevOps Engineer</p>
+    <p>Designed with HTML & CSS</p>
+</footer>
+
+</body>
+</html>
