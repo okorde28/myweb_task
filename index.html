@@ -26,7 +26,18 @@ body {
     color: #263244;
     line-height: 1.7;
 }
-
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .container {
+    width: 95%;
+  }
+  .hero h1 {
+    font-size: 32px;
+  }
+}
 /* Header */
 header {
     background: #111827;
