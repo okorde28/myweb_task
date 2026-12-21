@@ -332,7 +332,13 @@ footer {
 <!-- CONTACT -->
 <section id="contact">
     <h2 class="section-title">Contact Me</h2>
-
+<form action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="c8ec681e-708b-498c-bab7-72cbf1b7a614">
+  <input type="text" name="name" required>
+  <input type="email" name="email" required>
+  <textarea name="message" required></textarea>
+  <button type="submit">Submit</button>
+</form>
     <div class="card contact">
         <p>Email: <a href="mailto:okorde28@gmail.com">
             okorde28@gmail.com</a></p>
@@ -363,10 +369,4 @@ footer {
 </footer>
 
 </body>
-<form action="https://api.web3forms.com/submit" method="POST">
-  <input type="hidden" name="access_key" value="c8ec681e-708b-498c-bab7-72cbf1b7a614">
-  <input type="text" name="name" required>
-  <input type="email" name="email" required>
-  <textarea name="message" required></textarea>
-  <button type="submit">Submit</button>
-</form>
+
